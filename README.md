@@ -1,7 +1,8 @@
 # Sensor Device
 
-The goal of this project was to build a simple weather monitoring application using Visual Studio 2022 C#. The application reads temperature and humidity data from a MySQL database table. 
-These values are collected by a Raspberry Pi 5 using a DHT22 sensor and then stored in the database.
+The goal of this project was to build a simple weather monitoring application using Visual Studio 2026 C#. The application reads temperature and humidity data from a MySQL database table. 
+These values are collected by a Raspberry Pi 5 using a DHT22 sensor and then stored in the database. The same script also sends data every minute to an OLED display and, through an MQTT service, to other devices on the same network
+in this case to the Visual Studio 2026 C# application. 
 Another objective of the project was to create a portable solution that could be deployed on any network of the user's choosing with minimal configuration.
 The Python source code is included in the Python folder within this project. Python version 3.13.5 was used during the development of the project.
 
@@ -32,6 +33,29 @@ The HomePage folder contains the PHP files and resources required for the web-ba
 To display sensor data in graphical form, I used Google Charts, which provides a collection of interactive chart and graph components for web applications. Additional information can be found in Google Chart Gallery. [https://de...cs/gallery]
 In my setup, I assigned the hostname **sensordevice** to the Raspberry Pi 5. As a result, the web-based version of the application can be accessed from a web browser using the address http://sensordevice/, provided that hostname resolution is available on the network.
 
+### MQTT
+MQTT (Message Queuing Telemetry Transport) It is a lightweight, publish-subscribe network protocol designed for machine-to-machine (M2M) communication and the Internet of Things (IoT). It is ideal for low-bandwidth, high-latency, or unreliable networks, making it the standard for connecting remote devices, sensors, and mobile applications with minimal power consumption. More info about MQTT.
+
+### MQTT broker installation.
+Here is a short description how to install your own broker, in this case I have chosen Mosquitto, which can be used to send MQTT messages from the Raspberry Pi 5 device to another device.
+```
+sudo apt install mosquitto-clients
+sudo apt install mosquitto
+```
+Optionally if you wan't that the Mosquitto service starts automatically when device boots, then type.
+```
+sudo systemctl enable mosquitto
+```
+Python MQTT library installation.
+This project uses the Paho MQTT library for MQTT communication.
+```
+pip install paho-mqtt
+```
+These two lines are included in the Python script to send MQTT messages to other devices.
+```
+broker = sensordevicee"
+topic = "tempdata"
+```
 **Hardware used in this poject**
 - Raspberry Pi 5
 - DHT22 sensor
