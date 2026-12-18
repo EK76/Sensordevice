@@ -54,7 +54,7 @@ pip install paho-mqtt
 These two lines are included in the Python script to send MQTT messages to other devices.
 ```
 broker = sensordevicee"
-topic = "tempdata"
+topic = "wheatherata"
 ```
 **Hardware used in this poject**
 - Raspberry Pi 5
