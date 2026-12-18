@@ -46,7 +46,7 @@ Optionally if you wan't that the Mosquitto service starts automatically when dev
 ```
 sudo systemctl enable mosquitto
 ```
-Python MQTT library installation.
+### Python MQTT library installation.
 This project uses the Paho MQTT library for MQTT communication.
 ```
 pip install paho-mqtt
@@ -208,7 +208,7 @@ After=multi-user.target
 Type=simple
 EnvironmentFile=/etc/sensordevice/sensordevice.conf
 WorkingDirectory=/home/sensoruser/Sensordevice/
-user=sensoruser
+User=sensoruser
 ExecStart=/usr/bin/python3 /home/sensoruser/Sensordevice/sensor.py
 Restart=on-abort
 
