@@ -11,6 +11,7 @@ using Renci.SshNet.Common;
 using secInfo;
 using Syncfusion.DataSource;
 using System.Data;
+using System.Diagnostics;
 using System.Globalization;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
@@ -696,8 +697,8 @@ namespace Sensordevice
                 lastItem = listViewData.Items[countItems].SubItems[2].Text;
                 toolStripStatusLabelLocation.Text = "Data from database.";
                 toolStripStatusLabelRows.Text = "Numbers of rows: " + counterItems.ToString();
-                buttonSearch.Enabled = false;
-                dateTimePickerEndDate.Enabled = false;
+                //buttonSearch.Enabled = false;
+                //dateTimePickerEndDate.Enabled = false;
             }
             conn.Close();
         }
@@ -824,6 +825,38 @@ namespace Sensordevice
         {
             FormUpdatedevice updatedevice = new FormUpdatedevice();
             updatedevice.ShowDialog();
+        }
+
+        private void statusModeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FormWeatherData weatherData = new FormWeatherData();
+            weatherData.ShowDialog();
+        }
+
+        private void restartServiceToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                DialogResult dialogResult = MessageBox.Show("Are you sure that you want to restart the Sensor Device service?", "Sensor Device", MessageBoxButtons.YesNo);
+                if (dialogResult == DialogResult.Yes)
+                {
+                    ProcessStartInfo startInfo = new ProcessStartInfo();
+                    startInfo.FileName = "cmd.exe";
+                    startInfo.Arguments = "/C ssh sensoruser@sensordevice sudo systemctl restart sensordevice.service";
+                    startInfo.WindowStyle = ProcessWindowStyle.Hidden;
+
+                    using (Process process = new Process())
+                    {
+                        process.StartInfo = startInfo;
+                        process.Start();
+                        process.WaitForExit();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Sensor Device is not working!");
+            }
         }
     }
 }

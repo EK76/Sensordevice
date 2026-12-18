@@ -59,18 +59,18 @@ namespace Sensordevice
                         if (setColor2 == 0)
                         {
 
-                            listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext").ToString(), reader.GetInt32("infocode").ToString(), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
+                            listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext"), reader.GetInt32("infocode").ToString(), reader.GetString("comment"), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
                             listViewColumn.Items[indexStatus].ForeColor = Color.Green;
                         }
                         else if (setColor2 == 1)
                         {
 
-                            listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext").ToString(), reader.GetInt32("infocode").ToString(), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
+                            listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext"), reader.GetInt32("infocode").ToString(), reader.GetString("comment"), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
                             listViewColumn.Items[indexStatus].ForeColor = Color.Yellow;
                         }
                         else if (setColor2 == 2)
                         {
-                            listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext").ToString(), reader.GetInt32("infocode").ToString(), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
+                            listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext"), reader.GetInt32("infocode").ToString(), reader.GetString("comment"), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
                             listViewColumn.Items[indexStatus].ForeColor = Color.Red;
                         }
                         indexStatus++;
@@ -79,7 +79,7 @@ namespace Sensordevice
 
                     else
                     {
-                        listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext").ToString(), reader.GetInt32("infocode").ToString(), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
+                        listViewColumn.Items.Add(new ListViewItem(new string[] { reader.GetString("logtext"), reader.GetInt32("infocode").ToString(), reader.GetString("comment"), reader.GetDateTime("datecreated").ToString("dd-MM-yyyy HH:mm") }));
                     }
                     itemCount++;
 

@@ -53,9 +53,14 @@
             logNumberToolStripComboBox = new ToolStripComboBox();
             clearDatabaseToolStripMenuItem = new ToolStripMenuItem();
             modifyTableToolStripMenuItem = new ToolStripMenuItem();
+            toolStripMenuItem3 = new ToolStripSeparator();
             controlDeviceToolStripMenuItem = new ToolStripMenuItem();
+            updateDeviceToolStripMenuItem = new ToolStripMenuItem();
+            toolStripMenuItem2 = new ToolStripSeparator();
             restartDeviceToolStripMenuItem = new ToolStripMenuItem();
             shutdownDeviceToolStripMenuItem = new ToolStripMenuItem();
+            toolStripMenuItem1 = new ToolStripSeparator();
+            restartServiceToolStripMenuItem = new ToolStripMenuItem();
             viewToolStripMenuItem = new ToolStripMenuItem();
             graphToolStripMenuItem = new ToolStripMenuItem();
             fontSizeToolStripMenuItem = new ToolStripMenuItem();
@@ -80,9 +85,7 @@
             toolStripStatusLabelLocation = new ToolStripStatusLabel();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
             toolStripStatusLabel2 = new ToolStripStatusLabel();
-            toolStripStatusLabel3 = new ToolStripStatusLabel();
             statusStrip1 = new StatusStrip();
-            updateDeviceToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
             SuspendLayout();
@@ -186,7 +189,7 @@
             // 
             // toolsToolStripMenuItem
             // 
-            toolsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { restoreDatabaseToolStripMenuItem, backupDatabaseToolStripMenuItem, toolStripSeparator1, setDelayToolStripMenuItem, logNumberToolStripMenuItem, clearDatabaseToolStripMenuItem, modifyTableToolStripMenuItem, controlDeviceToolStripMenuItem });
+            toolsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { restoreDatabaseToolStripMenuItem, backupDatabaseToolStripMenuItem, toolStripSeparator1, setDelayToolStripMenuItem, logNumberToolStripMenuItem, clearDatabaseToolStripMenuItem, modifyTableToolStripMenuItem, toolStripMenuItem3, controlDeviceToolStripMenuItem });
             toolsToolStripMenuItem.Name = "toolsToolStripMenuItem";
             toolsToolStripMenuItem.Size = new Size(47, 20);
             toolsToolStripMenuItem.Text = "Tools";
@@ -195,27 +198,27 @@
             // restoreDatabaseToolStripMenuItem
             // 
             restoreDatabaseToolStripMenuItem.Name = "restoreDatabaseToolStripMenuItem";
-            restoreDatabaseToolStripMenuItem.Size = new Size(180, 22);
+            restoreDatabaseToolStripMenuItem.Size = new Size(164, 22);
             restoreDatabaseToolStripMenuItem.Text = "Restore Database";
             restoreDatabaseToolStripMenuItem.Click += restoreDatabaseToolStripMenuItem_Click_1;
             // 
             // backupDatabaseToolStripMenuItem
             // 
             backupDatabaseToolStripMenuItem.Name = "backupDatabaseToolStripMenuItem";
-            backupDatabaseToolStripMenuItem.Size = new Size(180, 22);
+            backupDatabaseToolStripMenuItem.Size = new Size(164, 22);
             backupDatabaseToolStripMenuItem.Text = "Backup Database";
             backupDatabaseToolStripMenuItem.Click += backupDatabaseToolStripMenuItem_Click_1;
             // 
             // toolStripSeparator1
             // 
             toolStripSeparator1.Name = "toolStripSeparator1";
-            toolStripSeparator1.Size = new Size(177, 6);
+            toolStripSeparator1.Size = new Size(161, 6);
             // 
             // setDelayToolStripMenuItem
             // 
             setDelayToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { minutesToolStripMenuItem, hourToolStripMenuItem, hoursToolStripMenuItem });
             setDelayToolStripMenuItem.Name = "setDelayToolStripMenuItem";
-            setDelayToolStripMenuItem.Size = new Size(180, 22);
+            setDelayToolStripMenuItem.Size = new Size(164, 22);
             setDelayToolStripMenuItem.Text = "Set Delay Time";
             // 
             // minutesToolStripMenuItem
@@ -243,7 +246,7 @@
             // 
             logNumberToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { logNumberToolStripComboBox });
             logNumberToolStripMenuItem.Name = "logNumberToolStripMenuItem";
-            logNumberToolStripMenuItem.Size = new Size(180, 22);
+            logNumberToolStripMenuItem.Size = new Size(164, 22);
             logNumberToolStripMenuItem.Text = "Set Log Number";
             // 
             // logNumberToolStripComboBox
@@ -256,37 +259,66 @@
             // clearDatabaseToolStripMenuItem
             // 
             clearDatabaseToolStripMenuItem.Name = "clearDatabaseToolStripMenuItem";
-            clearDatabaseToolStripMenuItem.Size = new Size(180, 22);
+            clearDatabaseToolStripMenuItem.Size = new Size(164, 22);
             clearDatabaseToolStripMenuItem.Text = "ClearTable";
             clearDatabaseToolStripMenuItem.Click += clearDatabaseToolStripMenuItem_Click_1;
             // 
             // modifyTableToolStripMenuItem
             // 
             modifyTableToolStripMenuItem.Name = "modifyTableToolStripMenuItem";
-            modifyTableToolStripMenuItem.Size = new Size(180, 22);
+            modifyTableToolStripMenuItem.Size = new Size(164, 22);
             modifyTableToolStripMenuItem.Text = "Modify Table";
             modifyTableToolStripMenuItem.Click += modifyTableToolStripMenuItem_Click;
             // 
+            // toolStripMenuItem3
+            // 
+            toolStripMenuItem3.Name = "toolStripMenuItem3";
+            toolStripMenuItem3.Size = new Size(161, 6);
+            // 
             // controlDeviceToolStripMenuItem
             // 
-            controlDeviceToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { restartDeviceToolStripMenuItem, shutdownDeviceToolStripMenuItem, updateDeviceToolStripMenuItem });
+            controlDeviceToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { updateDeviceToolStripMenuItem, toolStripMenuItem2, restartDeviceToolStripMenuItem, shutdownDeviceToolStripMenuItem, toolStripMenuItem1, restartServiceToolStripMenuItem });
             controlDeviceToolStripMenuItem.Name = "controlDeviceToolStripMenuItem";
-            controlDeviceToolStripMenuItem.Size = new Size(180, 22);
+            controlDeviceToolStripMenuItem.Size = new Size(164, 22);
             controlDeviceToolStripMenuItem.Text = "Control Device";
+            // 
+            // updateDeviceToolStripMenuItem
+            // 
+            updateDeviceToolStripMenuItem.Name = "updateDeviceToolStripMenuItem";
+            updateDeviceToolStripMenuItem.Size = new Size(166, 22);
+            updateDeviceToolStripMenuItem.Text = "Update Device";
+            updateDeviceToolStripMenuItem.Click += updateDeviceToolStripMenuItem_Click;
+            // 
+            // toolStripMenuItem2
+            // 
+            toolStripMenuItem2.Name = "toolStripMenuItem2";
+            toolStripMenuItem2.Size = new Size(163, 6);
             // 
             // restartDeviceToolStripMenuItem
             // 
             restartDeviceToolStripMenuItem.Name = "restartDeviceToolStripMenuItem";
-            restartDeviceToolStripMenuItem.Size = new Size(180, 22);
+            restartDeviceToolStripMenuItem.Size = new Size(166, 22);
             restartDeviceToolStripMenuItem.Text = "Restart Device";
             restartDeviceToolStripMenuItem.Click += restartDeviceToolStripMenuItem_Click;
             // 
             // shutdownDeviceToolStripMenuItem
             // 
             shutdownDeviceToolStripMenuItem.Name = "shutdownDeviceToolStripMenuItem";
-            shutdownDeviceToolStripMenuItem.Size = new Size(180, 22);
+            shutdownDeviceToolStripMenuItem.Size = new Size(166, 22);
             shutdownDeviceToolStripMenuItem.Text = "Shutdown Device";
             shutdownDeviceToolStripMenuItem.Click += shutdownDeviceToolStripMenuItem_Click_1;
+            // 
+            // toolStripMenuItem1
+            // 
+            toolStripMenuItem1.Name = "toolStripMenuItem1";
+            toolStripMenuItem1.Size = new Size(163, 6);
+            // 
+            // restartServiceToolStripMenuItem
+            // 
+            restartServiceToolStripMenuItem.Name = "restartServiceToolStripMenuItem";
+            restartServiceToolStripMenuItem.Size = new Size(166, 22);
+            restartServiceToolStripMenuItem.Text = "Restart Service";
+            restartServiceToolStripMenuItem.Click += restartServiceToolStripMenuItem_Click;
             // 
             // viewToolStripMenuItem
             // 
@@ -466,27 +498,14 @@
             toolStripStatusLabel2.Name = "toolStripStatusLabel2";
             toolStripStatusLabel2.Size = new Size(0, 17);
             // 
-            // toolStripStatusLabel3
-            // 
-            toolStripStatusLabel3.Name = "toolStripStatusLabel3";
-            toolStripStatusLabel3.Size = new Size(118, 17);
-            toolStripStatusLabel3.Text = "toolStripStatusLabel3";
-            // 
             // statusStrip1
             // 
-            statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabelRows, toolStripStatusLabelLocation, toolStripStatusLabel1, toolStripStatusLabel2, toolStripStatusLabel3 });
+            statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabelRows, toolStripStatusLabelLocation, toolStripStatusLabel1, toolStripStatusLabel2 });
             statusStrip1.Location = new Point(0, 1089);
             statusStrip1.Name = "statusStrip1";
             statusStrip1.Size = new Size(907, 22);
             statusStrip1.TabIndex = 6;
             statusStrip1.Text = "statusStrip1";
-            // 
-            // updateDeviceToolStripMenuItem
-            // 
-            updateDeviceToolStripMenuItem.Name = "updateDeviceToolStripMenuItem";
-            updateDeviceToolStripMenuItem.Size = new Size(180, 22);
-            updateDeviceToolStripMenuItem.Text = "Update Device";
-            updateDeviceToolStripMenuItem.Click += updateDeviceToolStripMenuItem_Click;
             // 
             // FormMain
             // 
@@ -573,8 +592,11 @@
         private ToolStripStatusLabel toolStripStatusLabelLocation;
         private ToolStripStatusLabel toolStripStatusLabel1;
         private ToolStripStatusLabel toolStripStatusLabel2;
-        private ToolStripStatusLabel toolStripStatusLabel3;
         private StatusStrip statusStrip1;
         private ToolStripMenuItem updateDeviceToolStripMenuItem;
+        private ToolStripSeparator toolStripMenuItem1;
+        private ToolStripMenuItem restartServiceToolStripMenuItem;
+        private ToolStripSeparator toolStripMenuItem3;
+        private ToolStripSeparator toolStripMenuItem2;
     }
 }
