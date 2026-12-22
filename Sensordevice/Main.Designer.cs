@@ -139,8 +139,8 @@
             // 
             deleteRowsToolStripMenuItem.Enabled = false;
             deleteRowsToolStripMenuItem.Name = "deleteRowsToolStripMenuItem";
-            deleteRowsToolStripMenuItem.Size = new Size(156, 22);
-            deleteRowsToolStripMenuItem.Text = "Delete Rows";
+            deleteRowsToolStripMenuItem.Size = new Size(180, 22);
+            deleteRowsToolStripMenuItem.Text = "Remove Rows";
             deleteRowsToolStripMenuItem.Click += deleteRowsToolStripMenuItem_Click;
             // 
             // deleteRows2ToolStripMenuItem
@@ -148,34 +148,34 @@
             deleteRows2ToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { deleteRowsNth2, deleteRowsNth3, deleteRowsNth4, deleteRowsNth5 });
             deleteRows2ToolStripMenuItem.Enabled = false;
             deleteRows2ToolStripMenuItem.Name = "deleteRows2ToolStripMenuItem";
-            deleteRows2ToolStripMenuItem.Size = new Size(156, 22);
-            deleteRows2ToolStripMenuItem.Text = "Delete Nth Row";
+            deleteRows2ToolStripMenuItem.Size = new Size(180, 22);
+            deleteRows2ToolStripMenuItem.Text = "Remove Nth Row";
             // 
             // deleteRowsNth2
             // 
             deleteRowsNth2.Name = "deleteRowsNth2";
-            deleteRowsNth2.Size = new Size(80, 22);
+            deleteRowsNth2.Size = new Size(180, 22);
             deleteRowsNth2.Text = "2";
             deleteRowsNth2.Click += deleteRowsNth2_Click;
             // 
             // deleteRowsNth3
             // 
             deleteRowsNth3.Name = "deleteRowsNth3";
-            deleteRowsNth3.Size = new Size(80, 22);
+            deleteRowsNth3.Size = new Size(180, 22);
             deleteRowsNth3.Text = "3";
             deleteRowsNth3.Click += deleteRowsNth3_Click;
             // 
             // deleteRowsNth4
             // 
             deleteRowsNth4.Name = "deleteRowsNth4";
-            deleteRowsNth4.Size = new Size(80, 22);
+            deleteRowsNth4.Size = new Size(180, 22);
             deleteRowsNth4.Text = "4";
             deleteRowsNth4.Click += deleteRowsNth4_Click;
             // 
             // deleteRowsNth5
             // 
             deleteRowsNth5.Name = "deleteRowsNth5";
-            deleteRowsNth5.Size = new Size(80, 22);
+            deleteRowsNth5.Size = new Size(180, 22);
             deleteRowsNth5.Text = "5";
             deleteRowsNth5.Click += deleteRowsNth5_Click;
             // 
@@ -183,7 +183,7 @@
             // 
             clearDataToolStripMenuItem.Enabled = false;
             clearDataToolStripMenuItem.Name = "clearDataToolStripMenuItem";
-            clearDataToolStripMenuItem.Size = new Size(156, 22);
+            clearDataToolStripMenuItem.Size = new Size(180, 22);
             clearDataToolStripMenuItem.Text = "Clear Data";
             clearDataToolStripMenuItem.Click += clearDataToolStripMenuItem_Click;
             // 

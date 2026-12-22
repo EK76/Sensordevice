@@ -47,20 +47,11 @@ namespace Sensordevice
         public FormWeatherData()
         {
             InitializeComponent();
-           /* SetStyle(ControlStyles.SupportsTransparentBackColor, true);
-            this.BackColor = this.labelWeatherData.BackColor;
-            this.menuStrip1.BackColor = this.menuStrip1.BackColor;
-            this.TransparencyKey = this.labelWeatherData.BackColor;
-            this.TransparencyKey = this.menuStrip1.BackColor;
-            Instance = this;*/
             this.BackColor = Color.FromArgb(245, 247, 250);
-
             RoundPanel(panelTemp, 20);
             RoundPanel(panelHum, 20);
-
             panelTemp.Resize += (s, e) =>
                 RoundPanel(panelTemp, 20);
-
             panelHum.Resize += (s, e) =>
                 RoundPanel(panelHum, 20);
         }
@@ -80,7 +71,7 @@ namespace Sensordevice
                 BeginInvoke(() =>
                 {
                     var pos = message.IndexOf('|');
-                    var dateMessage = message.Substring(1, 15);
+                    var dateMessage = message.Substring(0, 16);
                     var tempMessage = message.Substring(16, pos-16);
                     var humMessage = message.Substring(pos + 1).Trim();
                     labelDate.Text = dateMessage;
